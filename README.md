@@ -59,7 +59,6 @@ Tools/LLMs for Video Generation:
 **Generated Video 1:**  
 
 
-https://github.com/user-attachments/assets/17db7143-a522-490f-9aea-f33d6ba3c6a7
 
 
 ### Iteration 2 – Refined Prompt
@@ -69,7 +68,7 @@ https://github.com/user-attachments/assets/17db7143-a522-490f-9aea-f33d6ba3c6a7
 "Create a video of a mysterious temple glowing in the moonlight  beautiful  with fog around it with white firefliess flying around crows flying nearby, and moonlight passing through the fog. Use natural colours and smooth camera movement."
 
 **Generated Video 2:**  
-
+https://github.com/jefffri19/Ex.No.9/blob/main/Firefly%20Create%20a%20video%20of%20a%20mysterious%20temple%20glowing%20in%20the%20moonlight%20%20beautiful%20%20with%20fog%20around%20i.mp4
 
 ## 6. COMPARISON REPORT
 
