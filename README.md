@@ -1,7 +1,6 @@
 # Ex.No.9 Exploration of Prompting Techniques for Video Generation
 
-# Date:
-# Reg. No.:
+# Reg. No.: 212225060104
 
 # Aim:
 To demonstrate the ability of text-to-Video generation tools to reproduce an existing Video by crafting precise prompts. The goal is to identify key elements within the Video and use these details to generate an Video as close as possible to the original.
@@ -49,5 +48,41 @@ Tools/LLMs for Video Generation:
 3.	Prompts Used: The text prompts created during the experiment.
 4.	Comparison Report: A report highlighting the differences and similarities between the original and generated Videos, along with any adjustments made to the prompt.
 
+## 5. PROMPT GENERATION
+
+### Iteration 1 – Basic Prompt
+
+**Prompt:**
+
+"Create a video of a mysterious temple glowing in the moonlight."
+
+**Generated Video 1:**  
+
+
+https://github.com/user-attachments/assets/17db7143-a522-490f-9aea-f33d6ba3c6a7
+
+
+### Iteration 2 – Refined Prompt
+
+**Prompt:**
+
+"Create a video of a mysterious temple glowing in the moonlight  beautiful  with fog around it with white firefliess flying around crows flying nearby, and moonlight passing through the fog. Use natural colours and smooth camera movement."
+
+**Generated Video 2:**  
+
+
+## 6. COMPARISON REPORT
+
+| Prompt | Output Quality | Observation |
+|---|---|---|
+| Basic Prompt | Simple | Generated a basic waterfall scene with limited details. |
+| Refined Prompt | Improved | Added trees, rocks, birds, sunlight, and water movement. |
+
+## 7. OBSERVATION
+
+- The basic prompt generated a simple waterfall scene.
+- The refined prompt improved the background and added more natural elements.
+- The final detailed prompt provided better control over the scene, camera movement, lighting, and visual style.
+- Adding specific descriptions helped improve the quality of the generated video.
 ## Conclusion:
 By using detailed and well-crafted prompts, text-to-Video generation models can be effective in reproducing an Video closely. The quality of the generated Video depends on how accurately the prompt describes the Video's key elements. The experiment demonstrates the importance of prompt refinement and iteration when working with AI tools to achieve desired outcomes. With practice, the model can generate Videos that closely match real-world visuals, which is useful for creative and practical applications.
