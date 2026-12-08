@@ -74,8 +74,8 @@ https://github.com/jefffri19/Ex.No.9/blob/main/Firefly%20Create%20a%20video%20of
 
 | Prompt | Output Quality | Observation |
 |---|---|---|
-| Basic Prompt | Simple | Generated a basic waterfall scene with limited details. |
-| Refined Prompt | Improved | Added trees, rocks, birds, sunlight, and water movement. |
+| Basic Prompt | Simple | Generated a basic moonlight scene with limited details. |
+| Refined Prompt | Improved | Added bats, fireflies, with realistic frames. |
 
 ## 7. OBSERVATION
 
